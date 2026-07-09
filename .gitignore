@@ -1,0 +1,34 @@
+# Environment
+.env
+
+# Python cache
+__pycache__/
+.mypy_cache/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime data (journal/WAL files)
+data/bot.db-journal
+data/bot.db-wal
+data/bot.db-shm
+
+# Logs
+logs/
+
+# Large data files (re-downloadable)
+ar-tafsir-al-baghawi.json
+
+# Book PDFs (uploaded via Telegram, not in repo)
+data/books/*.pdf
